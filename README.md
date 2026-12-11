@@ -98,8 +98,8 @@ CoralWatch автоматизирует первичный разбор сним
 Требуется Python 3.10+ (проверено на Python 3.14).
 
 ```bash
-git clone https://github.com/stewart1s/CoralWatch.git
-cd CoralWatch
+git clone https://github.com/stewart1s/CoralWatch2.git
+cd CoralWatch2
 pip install -r requirements.txt
 ```
 
@@ -115,14 +115,14 @@ pip install -r requirements.txt
 
 ```bash
 !git clone https://github.com/stewart1s/CoralWatch2.git
-!cd CoralWatch
-!pip install -r /content/CoralWatch/requirements.txt
-%cd /content/CoralWatch
+!cd CoralWatch2
+!pip install -r /content/CoralWatch2/requirements.txt
+%cd /content/CoralWatch2
 from coralwatch import analyze_image
 ```
 
 ```bash
-result = analyze_image('/content/CoralWatch/images/1.jpg')
+result = analyze_image('/content/CoralWatch2/images/1.jpg')
 print(result)
 ```
 
