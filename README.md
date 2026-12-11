@@ -109,6 +109,21 @@ pip install -r requirements.txt
 
 ### Быстрый старт
 
+## В Google Colab - 2 ячейки для старта.
+
+```bash
+!git clone https://github.com/stewart1s/CoralWatch.git
+!cd CoralWatch
+!pip install -r /content/CoralWatch/requirements.txt
+%cd /content/CoralWatch
+from coralwatch import analyze_image
+```
+
+```bash
+result = analyze_image('/content/CoralWatch/images/1.jpg')
+print(result)
+```
+
 Откройте `Inference.ipynb` и выполните ячейки по порядку — он прогонит модель на примерах из `images/`.
 
 ### Анализ одной фотографии
