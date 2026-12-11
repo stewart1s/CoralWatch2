@@ -103,6 +103,8 @@ cd CoralWatch
 pip install -r requirements.txt
 ```
 
+Откройте `Inference.ipynb` и выполните ячейки по порядку — он прогонит модель на примерах из `images/`.
+
 Для запуска ноутбуков дополнительно нужен Jupyter (`pip install notebook`) или VS Code с расширением Jupyter.
 
 ## Использование
@@ -123,8 +125,6 @@ from coralwatch import analyze_image
 result = analyze_image('/content/CoralWatch/images/1.jpg')
 print(result)
 ```
-
-Откройте `Inference.ipynb` и выполните ячейки по порядку — он прогонит модель на примерах из `images/`.
 
 ### Анализ одной фотографии
 
