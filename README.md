@@ -114,7 +114,7 @@ pip install -r requirements.txt
 #### В Google Colab - 2 ячейки для старта.
 
 ```bash
-!git clone https://github.com/stewart1s/CoralWatch.git
+!git clone https://github.com/stewart1s/CoralWatch2.git
 !cd CoralWatch
 !pip install -r /content/CoralWatch/requirements.txt
 %cd /content/CoralWatch
